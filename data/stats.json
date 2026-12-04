@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T05:07:06.823Z",
+  "generatedAt": "2026-12-04T05:59:49.511Z",
   "source": "github-dependency-graph-sbom",
   "workspace": "orm-fight",
   "repoCount": 10,
@@ -31,15 +31,15 @@
         "commitTitle": "fix: add lockfile",
         "event": "push",
         "startedAt": "2026-05-11T23:29:44Z",
-        "finishedAt": "2026-05-11T23:30:01Z",
-        "durationMs": 17000,
+        "finishedAt": "2026-12-03T19:42:07Z",
+        "durationMs": 17784743000,
         "htmlUrl": "https://github.com/orm-fight/ledger-better-sqlite3/actions/runs/25703475347"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-better-sqlite3",
-        "createdAt": "2026-12-03T05:07:03Z",
+        "createdAt": "2026-12-04T05:59:46Z",
         "totalPackages": 42,
         "packagesByEcosystem": {
           "npm": 38,
@@ -55,9 +55,9 @@
           "MIT OR (MIT AND WTFPL)": 1
         },
         "unlicensedPackages": [
-          "actions/setup-node",
           "actions/checkout",
           "actions/upload-artifact",
+          "actions/setup-node",
           "com.github.orm-fight/ledger-better-sqlite3"
         ]
       }
@@ -89,15 +89,15 @@
         "commitTitle": "chore: initial scaffold — minimal double-entry ledger on Drizzle ORM",
         "event": "push",
         "startedAt": "2026-05-12T20:39:56Z",
-        "finishedAt": "2026-05-12T20:40:14Z",
-        "durationMs": 18000,
+        "finishedAt": "2026-12-04T01:01:35Z",
+        "durationMs": 17727699000,
         "htmlUrl": "https://github.com/orm-fight/ledger-drizzle/actions/runs/25760429641"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-drizzle",
-        "createdAt": "2026-12-03T05:07:03Z",
+        "createdAt": "2026-12-04T05:59:46Z",
         "totalPackages": 40,
         "packagesByEcosystem": {
           "npm": 39,
@@ -143,15 +143,15 @@
         "commitTitle": "chore: initial scaffold — minimal double-entry ledger on Kysely",
         "event": "push",
         "startedAt": "2026-05-12T20:39:57Z",
-        "finishedAt": "2026-05-12T20:40:12Z",
-        "durationMs": 15000,
+        "finishedAt": "2026-12-04T01:01:34Z",
+        "durationMs": 17727697000,
         "htmlUrl": "https://github.com/orm-fight/ledger-kysely/actions/runs/25760415033"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-kysely",
-        "createdAt": "2026-12-03T05:07:03Z",
+        "createdAt": "2026-12-04T05:59:46Z",
         "totalPackages": 40,
         "packagesByEcosystem": {
           "npm": 39,
@@ -197,15 +197,15 @@
         "commitTitle": "fix: enforce account FKs on journal entries",
         "event": "push",
         "startedAt": "2026-05-12T20:57:43Z",
-        "finishedAt": "2026-05-12T20:58:01Z",
-        "durationMs": 18000,
+        "finishedAt": "2026-12-04T01:07:31Z",
+        "durationMs": 17726988000,
         "htmlUrl": "https://github.com/orm-fight/ledger-mikro-orm/actions/runs/25761793383"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-mikro-orm",
-        "createdAt": "2026-12-03T05:07:04Z",
+        "createdAt": "2026-12-04T05:59:47Z",
         "totalPackages": 180,
         "packagesByEcosystem": {
           "npm": 179,
@@ -253,15 +253,15 @@
         "commitTitle": "chore: initial scaffold — minimal double-entry ledger on node:sqlite",
         "event": "push",
         "startedAt": "2026-05-12T20:39:58Z",
-        "finishedAt": "2026-05-12T20:40:16Z",
-        "durationMs": 18000,
+        "finishedAt": "2026-12-04T01:01:35Z",
+        "durationMs": 17727697000,
         "htmlUrl": "https://github.com/orm-fight/ledger-node-sqlite/actions/runs/25760462764"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-node-sqlite",
-        "createdAt": "2026-12-03T05:07:04Z",
+        "createdAt": "2026-12-04T05:59:47Z",
         "totalPackages": 1,
         "packagesByEcosystem": {
           "github": 1
@@ -300,15 +300,15 @@
         "commitTitle": "chore: initial scaffold — minimal double-entry ledger on Objection.js",
         "event": "push",
         "startedAt": "2026-05-12T20:39:59Z",
-        "finishedAt": "2026-05-12T20:40:21Z",
-        "durationMs": 22000,
+        "finishedAt": "2026-12-04T01:01:36Z",
+        "durationMs": 17727697000,
         "htmlUrl": "https://github.com/orm-fight/ledger-objection/actions/runs/25760477853"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-objection",
-        "createdAt": "2026-12-03T05:07:05Z",
+        "createdAt": "2026-12-04T05:59:47Z",
         "totalPackages": 151,
         "packagesByEcosystem": {
           "npm": 150,
@@ -359,15 +359,15 @@
         "commitTitle": "feature: use sbom api",
         "event": "push",
         "startedAt": "2026-05-11T16:09:55Z",
-        "finishedAt": "2026-05-11T16:10:38Z",
-        "durationMs": 43000,
+        "finishedAt": "2026-12-03T14:42:24Z",
+        "durationMs": 17793149000,
         "htmlUrl": "https://github.com/orm-fight/ledger-prisma/actions/runs/25681899378"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-prisma",
-        "createdAt": "2026-12-03T05:07:05Z",
+        "createdAt": "2026-12-04T05:59:48Z",
         "totalPackages": 39,
         "packagesByEcosystem": {
           "npm": 35,
@@ -416,15 +416,15 @@
         "commitTitle": "chore: initial scaffold — minimal double-entry ledger on Sequelize",
         "event": "push",
         "startedAt": "2026-05-12T20:40:00Z",
-        "finishedAt": "2026-05-12T20:40:19Z",
-        "durationMs": 19000,
+        "finishedAt": "2026-12-04T01:01:36Z",
+        "durationMs": 17727696000,
         "htmlUrl": "https://github.com/orm-fight/ledger-sequelize/actions/runs/25760500902"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-sequelize",
-        "createdAt": "2026-12-03T05:07:06Z",
+        "createdAt": "2026-12-04T05:59:48Z",
         "totalPackages": 140,
         "packagesByEcosystem": {
           "npm": 139,
@@ -473,15 +473,15 @@
         "commitTitle": "chore: update deps",
         "event": "push",
         "startedAt": "2026-05-11T14:53:38Z",
-        "finishedAt": "2026-05-11T14:53:58Z",
-        "durationMs": 20000,
+        "finishedAt": "2026-12-03T13:32:41Z",
+        "durationMs": 17793543000,
         "htmlUrl": "https://github.com/orm-fight/ledger-sqlite3/actions/runs/25677785509"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-sqlite3",
-        "createdAt": "2026-12-03T05:07:06Z",
+        "createdAt": "2026-12-04T05:59:49Z",
         "totalPackages": 1,
         "packagesByEcosystem": {
           "github": 1
@@ -520,15 +520,15 @@
         "commitTitle": "fix: enforce account FKs on journal entries",
         "event": "push",
         "startedAt": "2026-05-12T20:57:45Z",
-        "finishedAt": "2026-05-12T20:58:12Z",
-        "durationMs": 27000,
+        "finishedAt": "2026-12-04T01:07:33Z",
+        "durationMs": 17726988000,
         "htmlUrl": "https://github.com/orm-fight/ledger-typeorm/actions/runs/25761794562"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-typeorm",
-        "createdAt": "2026-12-03T05:07:06Z",
+        "createdAt": "2026-12-04T05:59:49Z",
         "totalPackages": 196,
         "packagesByEcosystem": {
           "npm": 195,
