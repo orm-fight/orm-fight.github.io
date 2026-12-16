@@ -1,7 +1,7 @@
 {
   "repo": "ledger-sqlite3",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:16:28.462Z",
+  "generatedAt": "2026-12-16T16:01:14.855Z",
   "schemaVersion": 2,
   "source": "github-dependency-graph-sbom",
   "category": "driver",
@@ -35,7 +35,7 @@
   "sbomSummary": {
     "spdxVersion": "SPDX-2.3",
     "documentName": "com.github.orm-fight/ledger-sqlite3",
-    "createdAt": "2026-12-16T01:16:27Z",
+    "createdAt": "2026-12-16T16:01:14Z",
     "totalPackages": 1,
     "packagesByEcosystem": {
       "github": 1
@@ -50,13 +50,13 @@
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
     "name": "com.github.orm-fight/ledger-sqlite3",
-    "documentNamespace": "https://spdx.org/spdxdocs/protobom/fdef8db7-140c-409a-9a26-78bed9cd4f01",
+    "documentNamespace": "https://spdx.org/spdxdocs/protobom/e0750bfd-5f12-4432-820b-9608b5d3f073",
     "creationInfo": {
       "creators": [
-        "Tool: protobom-v0.0.0-20261215161253-2b2dfa34d0e6+dirty",
+        "Tool: protobom-v0.0.0-20261216112221-e4b560a0f269+dirty",
         "Tool: GitHub.com-Dependency-Graph"
       ],
-      "created": "2026-12-16T01:16:27Z"
+      "created": "2026-12-16T16:01:14Z"
     },
     "packages": [
       {
