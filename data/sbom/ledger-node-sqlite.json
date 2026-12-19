@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "com.github.orm-fight/ledger-node-sqlite",
-  "documentNamespace": "https://spdx.org/spdxdocs/protobom/8f6965c0-1882-495f-8939-b9f985a2200f",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/5841fdce-d296-41d6-8609-8d810e60488d",
   "creationInfo": {
     "creators": [
-      "Tool: protobom-v0.0.0-20261217154312-de85100e131a+dirty",
+      "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
       "Tool: GitHub.com-Dependency-Graph",
       "Tool: npm-cyclonedx-sbom"
     ],
-    "created": "2026-12-18T11:24:19Z"
+    "created": "2026-12-19T10:49:32Z"
   },
   "packages": [
     {
