@@ -3,13 +3,13 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "com.github.orm-fight/ledger-sqlite3",
-  "documentNamespace": "https://spdx.org/spdxdocs/protobom/76c19203-6994-42ef-ba94-1ca1a681d6ab",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/d51c1398-f2a5-497d-b25a-af75d0098c67",
   "creationInfo": {
     "creators": [
       "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
       "Tool: GitHub.com-Dependency-Graph"
     ],
-    "created": "2026-12-24T12:32:42Z"
+    "created": "2026-12-25T12:18:09Z"
   },
   "packages": [
     {
