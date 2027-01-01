@@ -1,0 +1,72 @@
+{
+  "repo": "ledger-sqlite3",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T13:43:30.357Z",
+  "schemaVersion": 2,
+  "source": "github-dependency-graph-sbom",
+  "category": "driver",
+  "description": "Minimal double-entry ledger on top of sqlite3 (no ORM). Mirrors the Wikipedia Double-entry bookkeeping Transaction Example.",
+  "engines": {
+    "node": ">=20"
+  },
+  "direct": {
+    "dependencies": {
+      "sqlite3": "^5.1.7"
+    },
+    "devDependencies": {}
+  },
+  "ci": {
+    "status": "no-runs"
+  },
+  "sbomStatus": "ok",
+  "sbomSummary": {
+    "spdxVersion": "SPDX-2.3",
+    "documentName": "com.github.orm-fight/ledger-sqlite3",
+    "createdAt": "2027-01-01T13:43:29Z",
+    "totalPackages": 1,
+    "packagesByEcosystem": {
+      "github": 1
+    },
+    "licenses": {},
+    "unlicensedPackages": [
+      "com.github.orm-fight/ledger-sqlite3"
+    ]
+  },
+  "sbom": {
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "com.github.orm-fight/ledger-sqlite3",
+    "documentNamespace": "https://spdx.org/spdxdocs/protobom/f7540d52-328d-44d1-ac30-e05702bbe789",
+    "creationInfo": {
+      "creators": [
+        "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
+        "Tool: GitHub.com-Dependency-Graph"
+      ],
+      "created": "2027-01-01T13:43:29Z"
+    },
+    "packages": [
+      {
+        "name": "com.github.orm-fight/ledger-sqlite3",
+        "SPDXID": "SPDXRef-github-orm-fight-ledger-sqlite3-main-664640",
+        "versionInfo": "main",
+        "downloadLocation": "git+https://github.com/orm-fight/ledger-sqlite3",
+        "filesAnalyzed": false,
+        "externalRefs": [
+          {
+            "referenceCategory": "PACKAGE-MANAGER",
+            "referenceType": "purl",
+            "referenceLocator": "pkg:github/orm-fight/ledger-sqlite3@main"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "spdxElementId": "SPDXRef-DOCUMENT",
+        "relatedSpdxElement": "SPDXRef-github-orm-fight-ledger-sqlite3-main-664640",
+        "relationshipType": "DESCRIBES"
+      }
+    ]
+  }
+}

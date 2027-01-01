@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T13:11:25.000Z",
+  "generatedAt": "2027-01-01T13:43:30.357Z",
   "source": "github-dependency-graph-sbom",
   "workspace": "orm-fight",
   "repoCount": 10,
@@ -20,26 +20,13 @@
       "directDependencyCount": 1,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 2,
-        "runAttempt": 1,
-        "headSha": "cbe024b846d20a256ba095a98d379bddb09b820b",
-        "commitTitle": "fix: add lockfile",
-        "event": "push",
-        "startedAt": "2026-05-11T23:29:44Z",
-        "finishedAt": "2026-12-03T19:42:07Z",
-        "durationMs": 17784743000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-better-sqlite3/actions/runs/25703475347"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-better-sqlite3",
-        "createdAt": "2026-12-31T13:11:22Z",
+        "createdAt": "2027-01-01T13:43:27Z",
         "totalPackages": 42,
         "packagesByEcosystem": {
           "npm": 38,
@@ -78,26 +65,13 @@
       "directDependencyCount": 2,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 1,
-        "runAttempt": 2,
-        "headSha": "88bba03c41c5d099ca161d79b2260dc97c9c6de2",
-        "commitTitle": "chore: initial scaffold — minimal double-entry ledger on Drizzle ORM",
-        "event": "push",
-        "startedAt": "2026-05-12T20:39:56Z",
-        "finishedAt": "2026-12-04T01:01:35Z",
-        "durationMs": 17727699000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-drizzle/actions/runs/25760429641"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-drizzle",
-        "createdAt": "2026-12-31T13:11:22Z",
+        "createdAt": "2027-01-01T13:43:27Z",
         "totalPackages": 40,
         "packagesByEcosystem": {
           "npm": 39,
@@ -151,7 +125,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-kysely",
-        "createdAt": "2026-12-31T13:11:22Z",
+        "createdAt": "2027-01-01T13:43:28Z",
         "totalPackages": 40,
         "packagesByEcosystem": {
           "npm": 39,
@@ -186,26 +160,13 @@
       "directDependencyCount": 2,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 2,
-        "runAttempt": 1,
-        "headSha": "42ce92dbeadef852baad7ae580ec52dfa46a0925",
-        "commitTitle": "fix: enforce account FKs on journal entries",
-        "event": "push",
-        "startedAt": "2026-05-12T20:57:43Z",
-        "finishedAt": "2026-12-04T01:07:31Z",
-        "durationMs": 17726988000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-mikro-orm/actions/runs/25761793383"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-mikro-orm",
-        "createdAt": "2026-12-31T13:11:23Z",
+        "createdAt": "2027-01-01T13:43:28Z",
         "totalPackages": 180,
         "packagesByEcosystem": {
           "npm": 179,
@@ -242,26 +203,13 @@
       "directDependencyCount": 0,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 1,
-        "runAttempt": 2,
-        "headSha": "1af45ba1210bc0504fda7f6731b6be03f9f8a950",
-        "commitTitle": "chore: initial scaffold — minimal double-entry ledger on node:sqlite",
-        "event": "push",
-        "startedAt": "2026-05-12T20:39:58Z",
-        "finishedAt": "2026-12-04T01:01:35Z",
-        "durationMs": 17727697000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-node-sqlite/actions/runs/25760462764"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-node-sqlite",
-        "createdAt": "2026-12-31T13:11:23Z",
+        "createdAt": "2027-01-01T13:43:28Z",
         "totalPackages": 1,
         "packagesByEcosystem": {
           "github": 1
@@ -308,7 +256,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-objection",
-        "createdAt": "2026-12-31T13:11:23Z",
+        "createdAt": "2027-01-01T13:43:29Z",
         "totalPackages": 151,
         "packagesByEcosystem": {
           "npm": 150,
@@ -348,26 +296,13 @@
       "directDependencyCount": 1,
       "directDevDependencyCount": 1,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 2,
-        "runAttempt": 2,
-        "headSha": "763b70dca7ccace08bcfb7dcb50ce3bb58ccd66c",
-        "commitTitle": "feature: use sbom api",
-        "event": "push",
-        "startedAt": "2026-05-11T16:09:55Z",
-        "finishedAt": "2026-12-03T14:42:24Z",
-        "durationMs": 17793149000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-prisma/actions/runs/25681899378"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-prisma",
-        "createdAt": "2026-12-31T13:11:24Z",
+        "createdAt": "2027-01-01T13:43:29Z",
         "totalPackages": 39,
         "packagesByEcosystem": {
           "npm": 35,
@@ -405,26 +340,13 @@
       "directDependencyCount": 2,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 1,
-        "runAttempt": 2,
-        "headSha": "c07d9824be8785119a591b717718d5cde64eb98f",
-        "commitTitle": "chore: initial scaffold — minimal double-entry ledger on Sequelize",
-        "event": "push",
-        "startedAt": "2026-05-12T20:40:00Z",
-        "finishedAt": "2026-12-04T01:01:36Z",
-        "durationMs": 17727696000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-sequelize/actions/runs/25760500902"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-sequelize",
-        "createdAt": "2026-12-31T13:11:24Z",
+        "createdAt": "2027-01-01T13:43:29Z",
         "totalPackages": 140,
         "packagesByEcosystem": {
           "npm": 139,
@@ -462,26 +384,13 @@
       "directDependencyCount": 1,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 2,
-        "runAttempt": 1,
-        "headSha": "a218709109d3c1fb38b55ec3f24cbf7cbf61bb87",
-        "commitTitle": "chore: update deps",
-        "event": "push",
-        "startedAt": "2026-05-11T14:53:38Z",
-        "finishedAt": "2026-12-03T13:32:41Z",
-        "durationMs": 17793543000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-sqlite3/actions/runs/25677785509"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-sqlite3",
-        "createdAt": "2026-12-31T13:11:24Z",
+        "createdAt": "2027-01-01T13:43:29Z",
         "totalPackages": 1,
         "packagesByEcosystem": {
           "github": 1
@@ -509,26 +418,13 @@
       "directDependencyCount": 3,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 2,
-        "runAttempt": 1,
-        "headSha": "bde1b8df00a3c565030af360e14172026360688b",
-        "commitTitle": "fix: enforce account FKs on journal entries",
-        "event": "push",
-        "startedAt": "2026-05-12T20:57:45Z",
-        "finishedAt": "2026-12-04T01:07:33Z",
-        "durationMs": 17726988000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-typeorm/actions/runs/25761794562"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-typeorm",
-        "createdAt": "2026-12-31T13:11:24Z",
+        "createdAt": "2027-01-01T13:43:30Z",
         "totalPackages": 196,
         "packagesByEcosystem": {
           "npm": 195,
