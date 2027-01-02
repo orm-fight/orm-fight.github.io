@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T13:43:30.357Z",
+  "generatedAt": "2027-01-02T12:19:08.535Z",
   "source": "github-dependency-graph-sbom",
   "workspace": "orm-fight",
   "repoCount": 10,
@@ -26,7 +26,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-better-sqlite3",
-        "createdAt": "2027-01-01T13:43:27Z",
+        "createdAt": "2027-01-02T12:19:05Z",
         "totalPackages": 42,
         "packagesByEcosystem": {
           "npm": 38,
@@ -42,9 +42,9 @@
           "MIT OR (MIT AND WTFPL)": 1
         },
         "unlicensedPackages": [
-          "actions/checkout",
           "actions/upload-artifact",
           "actions/setup-node",
+          "actions/checkout",
           "com.github.orm-fight/ledger-better-sqlite3"
         ]
       }
@@ -71,7 +71,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-drizzle",
-        "createdAt": "2027-01-01T13:43:27Z",
+        "createdAt": "2027-01-02T12:19:05Z",
         "totalPackages": 40,
         "packagesByEcosystem": {
           "npm": 39,
@@ -106,26 +106,13 @@
       "directDependencyCount": 2,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 1,
-        "runAttempt": 2,
-        "headSha": "0144b17d0c07c3324a67defee2e56cb49e6414bd",
-        "commitTitle": "chore: initial scaffold — minimal double-entry ledger on Kysely",
-        "event": "push",
-        "startedAt": "2026-05-12T20:39:57Z",
-        "finishedAt": "2026-12-04T01:01:34Z",
-        "durationMs": 17727697000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-kysely/actions/runs/25760415033"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-kysely",
-        "createdAt": "2027-01-01T13:43:28Z",
+        "createdAt": "2027-01-02T12:19:06Z",
         "totalPackages": 40,
         "packagesByEcosystem": {
           "npm": 39,
@@ -166,7 +153,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-mikro-orm",
-        "createdAt": "2027-01-01T13:43:28Z",
+        "createdAt": "2027-01-02T12:19:06Z",
         "totalPackages": 180,
         "packagesByEcosystem": {
           "npm": 179,
@@ -209,7 +196,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-node-sqlite",
-        "createdAt": "2027-01-01T13:43:28Z",
+        "createdAt": "2027-01-02T12:19:06Z",
         "totalPackages": 1,
         "packagesByEcosystem": {
           "github": 1
@@ -237,26 +224,13 @@
       "directDependencyCount": 3,
       "directDevDependencyCount": 0,
       "ci": {
-        "status": "ok",
-        "workflowName": "CI",
-        "workflowPath": ".github/workflows/ci.yml",
-        "runStatus": "completed",
-        "conclusion": "success",
-        "runNumber": 1,
-        "runAttempt": 2,
-        "headSha": "844248ce8cec7c8d47329e61119e0d53d790d3fc",
-        "commitTitle": "chore: initial scaffold — minimal double-entry ledger on Objection.js",
-        "event": "push",
-        "startedAt": "2026-05-12T20:39:59Z",
-        "finishedAt": "2026-12-04T01:01:36Z",
-        "durationMs": 17727697000,
-        "htmlUrl": "https://github.com/orm-fight/ledger-objection/actions/runs/25760477853"
+        "status": "no-runs"
       },
       "sbomStatus": "ok",
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-objection",
-        "createdAt": "2027-01-01T13:43:29Z",
+        "createdAt": "2027-01-02T12:19:07Z",
         "totalPackages": 151,
         "packagesByEcosystem": {
           "npm": 150,
@@ -302,7 +276,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-prisma",
-        "createdAt": "2027-01-01T13:43:29Z",
+        "createdAt": "2027-01-02T12:19:07Z",
         "totalPackages": 39,
         "packagesByEcosystem": {
           "npm": 35,
@@ -317,9 +291,9 @@
           "BSD-2-Clause": 1
         },
         "unlicensedPackages": [
-          "actions/checkout",
           "actions/upload-artifact",
           "actions/setup-node",
+          "actions/checkout",
           "com.github.orm-fight/ledger-prisma"
         ]
       }
@@ -346,7 +320,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-sequelize",
-        "createdAt": "2027-01-01T13:43:29Z",
+        "createdAt": "2027-01-02T12:19:07Z",
         "totalPackages": 140,
         "packagesByEcosystem": {
           "npm": 139,
@@ -390,7 +364,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-sqlite3",
-        "createdAt": "2027-01-01T13:43:29Z",
+        "createdAt": "2027-01-02T12:19:08Z",
         "totalPackages": 1,
         "packagesByEcosystem": {
           "github": 1
@@ -424,7 +398,7 @@
       "sbom": {
         "spdxVersion": "SPDX-2.3",
         "documentName": "com.github.orm-fight/ledger-typeorm",
-        "createdAt": "2027-01-01T13:43:30Z",
+        "createdAt": "2027-01-02T12:19:08Z",
         "totalPackages": 196,
         "packagesByEcosystem": {
           "npm": 195,

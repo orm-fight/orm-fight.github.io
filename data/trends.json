@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T13:43:33.214Z",
+  "generatedAt": "2027-01-02T12:19:10.412Z",
   "windowDays": 30,
   "snapshotDates": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -31,16 +30,13 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "repos": {
     "ledger-better-sqlite3": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 42
-        },
-        {
           "date": "2026-12-04",
           "value": 42
         },
@@ -150,15 +146,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 42
+        },
+        {
+          "date": "2027-01-02",
           "value": 42
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 1
-        },
-        {
           "date": "2026-12-04",
           "value": 1
         },
@@ -268,16 +264,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 1
+        },
+        {
+          "date": "2027-01-02",
           "value": 1
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "cbe024b846d20a256ba095a98d379bddb09b820b"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "cbe024b846d20a256ba095a98d379bddb09b820b"
@@ -414,6 +409,11 @@
         },
         {
           "date": "2027-01-01",
+          "conclusion": null,
+          "headSha": null
+        },
+        {
+          "date": "2027-01-02",
           "conclusion": null,
           "headSha": null
         }
@@ -432,10 +432,6 @@
     "ledger-drizzle": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 40
-        },
-        {
           "date": "2026-12-04",
           "value": 40
         },
@@ -545,15 +541,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 40
+        },
+        {
+          "date": "2027-01-02",
           "value": 40
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 2
-        },
-        {
           "date": "2026-12-04",
           "value": 2
         },
@@ -663,16 +659,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 2
+        },
+        {
+          "date": "2027-01-02",
           "value": 2
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "88bba03c41c5d099ca161d79b2260dc97c9c6de2"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "88bba03c41c5d099ca161d79b2260dc97c9c6de2"
@@ -809,6 +804,11 @@
         },
         {
           "date": "2027-01-01",
+          "conclusion": null,
+          "headSha": null
+        },
+        {
+          "date": "2027-01-02",
           "conclusion": null,
           "headSha": null
         }
@@ -827,10 +827,6 @@
     "ledger-kysely": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 40
-        },
-        {
           "date": "2026-12-04",
           "value": 40
         },
@@ -940,15 +936,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 40
+        },
+        {
+          "date": "2027-01-02",
           "value": 40
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 2
-        },
-        {
           "date": "2026-12-04",
           "value": 2
         },
@@ -1058,16 +1054,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 2
+        },
+        {
+          "date": "2027-01-02",
           "value": 2
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "0144b17d0c07c3324a67defee2e56cb49e6414bd"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "0144b17d0c07c3324a67defee2e56cb49e6414bd"
@@ -1206,18 +1201,27 @@
           "date": "2027-01-01",
           "conclusion": "success",
           "headSha": "0144b17d0c07c3324a67defee2e56cb49e6414bd"
+        },
+        {
+          "date": "2027-01-02",
+          "conclusion": null,
+          "headSha": null
         }
       ],
-      "changes": [],
-      "lastChangeDate": null
+      "changes": [
+        {
+          "date": "2027-01-02",
+          "kind": "ci-flip",
+          "from": "success",
+          "to": null,
+          "runUrl": null
+        }
+      ],
+      "lastChangeDate": "2027-01-02"
     },
     "ledger-mikro-orm": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 180
-        },
-        {
           "date": "2026-12-04",
           "value": 180
         },
@@ -1327,15 +1331,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 180
+        },
+        {
+          "date": "2027-01-02",
           "value": 180
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 2
-        },
-        {
           "date": "2026-12-04",
           "value": 2
         },
@@ -1445,16 +1449,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 2
+        },
+        {
+          "date": "2027-01-02",
           "value": 2
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "42ce92dbeadef852baad7ae580ec52dfa46a0925"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "42ce92dbeadef852baad7ae580ec52dfa46a0925"
@@ -1591,6 +1594,11 @@
         },
         {
           "date": "2027-01-01",
+          "conclusion": null,
+          "headSha": null
+        },
+        {
+          "date": "2027-01-02",
           "conclusion": null,
           "headSha": null
         }
@@ -1609,10 +1617,6 @@
     "ledger-node-sqlite": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 1
-        },
-        {
           "date": "2026-12-04",
           "value": 1
         },
@@ -1722,15 +1726,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 1
+        },
+        {
+          "date": "2027-01-02",
           "value": 1
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 0
-        },
-        {
           "date": "2026-12-04",
           "value": 0
         },
@@ -1840,16 +1844,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 0
+        },
+        {
+          "date": "2027-01-02",
           "value": 0
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "1af45ba1210bc0504fda7f6731b6be03f9f8a950"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "1af45ba1210bc0504fda7f6731b6be03f9f8a950"
@@ -1986,6 +1989,11 @@
         },
         {
           "date": "2027-01-01",
+          "conclusion": null,
+          "headSha": null
+        },
+        {
+          "date": "2027-01-02",
           "conclusion": null,
           "headSha": null
         }
@@ -2004,10 +2012,6 @@
     "ledger-objection": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 151
-        },
-        {
           "date": "2026-12-04",
           "value": 151
         },
@@ -2117,15 +2121,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 151
+        },
+        {
+          "date": "2027-01-02",
           "value": 151
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 3
-        },
-        {
           "date": "2026-12-04",
           "value": 3
         },
@@ -2235,16 +2239,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 3
+        },
+        {
+          "date": "2027-01-02",
           "value": 3
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "844248ce8cec7c8d47329e61119e0d53d790d3fc"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "844248ce8cec7c8d47329e61119e0d53d790d3fc"
@@ -2383,18 +2386,27 @@
           "date": "2027-01-01",
           "conclusion": "success",
           "headSha": "844248ce8cec7c8d47329e61119e0d53d790d3fc"
+        },
+        {
+          "date": "2027-01-02",
+          "conclusion": null,
+          "headSha": null
         }
       ],
-      "changes": [],
-      "lastChangeDate": null
+      "changes": [
+        {
+          "date": "2027-01-02",
+          "kind": "ci-flip",
+          "from": "success",
+          "to": null,
+          "runUrl": null
+        }
+      ],
+      "lastChangeDate": "2027-01-02"
     },
     "ledger-prisma": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 39
-        },
-        {
           "date": "2026-12-04",
           "value": 39
         },
@@ -2504,15 +2516,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 39
+        },
+        {
+          "date": "2027-01-02",
           "value": 39
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 2
-        },
-        {
           "date": "2026-12-04",
           "value": 2
         },
@@ -2622,16 +2634,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 2
+        },
+        {
+          "date": "2027-01-02",
           "value": 2
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "763b70dca7ccace08bcfb7dcb50ce3bb58ccd66c"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "763b70dca7ccace08bcfb7dcb50ce3bb58ccd66c"
@@ -2768,6 +2779,11 @@
         },
         {
           "date": "2027-01-01",
+          "conclusion": null,
+          "headSha": null
+        },
+        {
+          "date": "2027-01-02",
           "conclusion": null,
           "headSha": null
         }
@@ -2786,10 +2802,6 @@
     "ledger-sequelize": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 140
-        },
-        {
           "date": "2026-12-04",
           "value": 140
         },
@@ -2899,15 +2911,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 140
+        },
+        {
+          "date": "2027-01-02",
           "value": 140
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 2
-        },
-        {
           "date": "2026-12-04",
           "value": 2
         },
@@ -3017,16 +3029,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 2
+        },
+        {
+          "date": "2027-01-02",
           "value": 2
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "c07d9824be8785119a591b717718d5cde64eb98f"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "c07d9824be8785119a591b717718d5cde64eb98f"
@@ -3163,6 +3174,11 @@
         },
         {
           "date": "2027-01-01",
+          "conclusion": null,
+          "headSha": null
+        },
+        {
+          "date": "2027-01-02",
           "conclusion": null,
           "headSha": null
         }
@@ -3181,10 +3197,6 @@
     "ledger-sqlite3": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 1
-        },
-        {
           "date": "2026-12-04",
           "value": 1
         },
@@ -3294,15 +3306,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 1
+        },
+        {
+          "date": "2027-01-02",
           "value": 1
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 1
-        },
-        {
           "date": "2026-12-04",
           "value": 1
         },
@@ -3412,16 +3424,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 1
+        },
+        {
+          "date": "2027-01-02",
           "value": 1
         }
       ],
       "ciSeries": [
         {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "a218709109d3c1fb38b55ec3f24cbf7cbf61bb87"
-        },
-        {
           "date": "2026-12-04",
           "conclusion": "success",
           "headSha": "a218709109d3c1fb38b55ec3f24cbf7cbf61bb87"
@@ -3558,6 +3569,11 @@
         },
         {
           "date": "2027-01-01",
+          "conclusion": null,
+          "headSha": null
+        },
+        {
+          "date": "2027-01-02",
           "conclusion": null,
           "headSha": null
         }
@@ -3576,10 +3592,6 @@
     "ledger-typeorm": {
       "totalPackagesSeries": [
         {
-          "date": "2026-12-03",
-          "value": 196
-        },
-        {
           "date": "2026-12-04",
           "value": 196
         },
@@ -3689,15 +3701,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 196
+        },
+        {
+          "date": "2027-01-02",
           "value": 196
         }
       ],
       "directDepCountSeries": [
         {
-          "date": "2026-12-03",
-          "value": 3
-        },
-        {
           "date": "2026-12-04",
           "value": 3
         },
@@ -3808,14 +3820,13 @@
         {
           "date": "2027-01-01",
           "value": 3
+        },
+        {
+          "date": "2027-01-02",
+          "value": 3
         }
       ],
       "ciSeries": [
-        {
-          "date": "2026-12-03",
-          "conclusion": "success",
-          "headSha": "bde1b8df00a3c565030af360e14172026360688b"
-        },
         {
           "date": "2026-12-04",
           "conclusion": "success",
@@ -3955,6 +3966,11 @@
           "date": "2027-01-01",
           "conclusion": null,
           "headSha": null
+        },
+        {
+          "date": "2027-01-02",
+          "conclusion": null,
+          "headSha": null
         }
       ],
       "changes": [
@@ -3970,6 +3986,22 @@
     }
   },
   "feed": [
+    {
+      "date": "2027-01-02",
+      "kind": "ci-flip",
+      "from": "success",
+      "to": null,
+      "runUrl": null,
+      "repo": "ledger-kysely"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "ci-flip",
+      "from": "success",
+      "to": null,
+      "runUrl": null,
+      "repo": "ledger-objection"
+    },
     {
       "date": "2027-01-01",
       "kind": "ci-flip",
